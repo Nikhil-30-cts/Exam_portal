@@ -1,0 +1,14 @@
+com\examportal\resultservice\entity\Result.class
+com\examportal\resultservice\security\SecurityConfig.class
+com\examportal\resultservice\ResultServiceApplication.class
+com\examportal\resultservice\entity\Grade.class
+com\examportal\resultservice\service\ResultService.class
+com\examportal\resultservice\security\JwtRequestFilter.class
+com\examportal\resultservice\repository\ResultAnalyticsRepository.class
+com\examportal\resultservice\security\JwtAuthenticationEntryPoint.class
+com\examportal\resultservice\entity\ResultAnalytics.class
+com\examportal\resultservice\security\JwtUtil.class
+com\examportal\resultservice\repository\ExamResultRepository.class
+com\examportal\resultservice\controller\ResultController.class
+com\examportal\resultservice\entity\ExamResult.class
+com\examportal\resultservice\repository\ResultRepository.class
